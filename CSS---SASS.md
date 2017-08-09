@@ -1,7 +1,3 @@
-# Airbnb CSS / Sass Styleguide
-
-*A mostly reasonable approach to CSS and Sass*
-
 ## Table of Contents
 
 1. [Terminology](#terminology)
