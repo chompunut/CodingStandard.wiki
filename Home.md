@@ -1,1 +1,2 @@
-Welcome to the CodingStandard wiki!
+Coding Standard ได้รวบรวม standard ต่าง ๆ ที่มีคนกำหนดไว้ ขอความร่วมมือให้ developer ทำตาม standard นี้ ในทุกโปรเจค
+ในกรณีที่ลูกค้ามี standard ของเขาอยู่แล้ว ให้ยึดตามของลูกค้า แต่ถ้าลูกค้าไม่ได้กำหนด standard บางอย่างไว้ ให้ทำตาม standard ในนี้แทน
