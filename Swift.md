@@ -1,4 +1,4 @@
-### Updated for Swift 3 (modified from [source](https://github.com/raywenderlich/swift-style-guide))
+### Updated for Swift 3 (adapted from [raywenderlich](https://github.com/raywenderlich/swift-style-guide))
 
 ## Table of Contents
 
