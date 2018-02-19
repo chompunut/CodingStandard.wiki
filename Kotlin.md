@@ -1,7 +1,9 @@
 ## Android Studio Coding Style
 
 ## Style guide
+
 https://github.com/raywenderlich/kotlin-style-guide
+
 https://android.github.io/kotlin-guides/style.html
 
 ## Table of Contents
